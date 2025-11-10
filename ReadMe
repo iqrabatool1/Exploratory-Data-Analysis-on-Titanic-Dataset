@@ -1,0 +1,92 @@
+Exploratory Data Analysis on Titanic Dataset
+
+This project explores the Titanic dataset to uncover key insights into passenger survival 
+patterns using Python data analysis and visualization tools.
+
+Objective
+To analyze and visualize the Titanic dataset, identify relationships among features, and 
+understand factors that influenced survival during the disaster.
+
+Tools & Libraries
+
+Python
+Pandas – Data manipulation and cleaning
+NumPy – Numerical operations
+Matplotlib – Data visualization
+Seaborn – Statistical plots and heatmaps
+
+Steps & Process
+1. Import & Explore Data
+Loaded dataset (tested.csv) using pandas
+Displayed first few records, data types, and summary statistics
+Checked for missing values and unique entries
+
+2. Data Cleaning
+
+Filled missing Age values with median
+Filled missing Embarked values with mode
+Dropped Cabin column (too many missing entries)
+Encoded categorical variables (Sex, Embarked) for numerical analysis
+
+3. Data Visualization
+
+Created several visualizations to explore survival patterns:
+Bar Plot — Survival rate by gender
+Bar Plot — Survival rate by passenger class
+Histogram — Age distribution for survivors vs. non-survivors
+Heatmap — Correlation between features
+
+ Key Insights
+
+Females had a significantly higher survival rate than males.
+First-class passengers were more likely to survive than lower-class passengers.
+Younger passengers had a slightly better survival rate.
+Strong correlation between Pclass and Fare — higher-class passengers paid higher fares and had better survival odds.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Titanic-EDA/
+│
+├── data/
+│   └── tested.csv
+│
+├── notebooks/
+│   └── Titanic_EDA.ipynb          # (if you want to upload your notebook version)
+│
+├── images/
+│   ├── survival_by_gender.png
+│   ├── survival_by_class.png
+│   ├── age_distribution.png
+│   └── correlation_heatmap.png
+│
+├── scripts/
+│   └── titanic_eda.py             # your provided Python code
+│
+└── README.md                      # project documentation
